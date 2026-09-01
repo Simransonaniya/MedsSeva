@@ -1,0 +1,9 @@
+[
+  {"id": "kb_fever_001", "category": "fever", "source_file": "fever/fever_overview.md"},
+  {"id": "kb_dengue_001", "category": "dengue", "source_file": "dengue/dengue_overview.md"},
+  {"id": "kb_diabetes_001", "category": "diabetes", "source_file": "diabetes/diabetes_overview.md"},
+  {"id": "kb_thyroid_001", "category": "thyroid", "source_file": "thyroid/thyroid_overview.md"},
+  {"id": "kb_vitamin_001", "category": "vitamin", "source_file": "vitamin/vitamin_overview.md"},
+  {"id": "kb_heart_001", "category": "heart", "source_file": "heart/heart_overview.md"},
+  {"id": "kb_general_001", "category": "general", "source_file": "general/general_health_info.md"}
+]
