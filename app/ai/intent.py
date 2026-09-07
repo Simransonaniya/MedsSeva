@@ -11,7 +11,7 @@ HINGLISH_MARKERS = [
     "papa", "mummy", "abhi", "please", "bhai",
 ]
 
-PRICE_KEYWORDS = ["price", "cost", "how much", "kitna", "kitne", "kitna ka", "rate", "charge", "fees"]
+PRICE_KEYWORDS = ["price", "cost", "how much", "kitna", "kitne", "kitna ka", "rate", "charge", "fees", "paisa", "paise", "rupiya"]
 SEARCH_KEYWORDS = ["show", "list", "find", "search", "available", "dikhao", "batao"]
 RECOMMEND_KEYWORDS = [
     "which test", "what test", "suggest", "recommend", "should i take", "kaunsa test",

@@ -52,7 +52,21 @@ class TestRepository:
         cursor = self.collection.find(
             {"active": True, "category": {"$regex": f"^{category}$", "$options": "i"}}
         ).limit(limit)
-        return [doc async for doc in cursor]
+        results = [doc async for doc in cursor]
+        if results:
+            return results
+        base_name = category.lower().removesuffix(" test").strip()
+        fallback_cursor = self.collection.find(
+            {
+                "active": True,
+                "$or": [
+                    {"category": {"$regex": category, "$options": "i"}},
+                    {"category": {"$regex": base_name, "$options": "i"}},
+                    {"keywords": {"$regex": base_name, "$options": "i"}},
+                ],
+            }
+        ).limit(limit)
+        return [doc async for doc in fallback_cursor]
 
     async def get_by_price_range(
         self, max_price: Optional[float] = None, min_price: Optional[float] = None, limit: int = 20

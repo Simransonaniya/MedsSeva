@@ -21,10 +21,10 @@ async def test_search_tests(client):
 
 @pytest.mark.asyncio
 async def test_get_test_by_id(client):
-    resp = await client.get("/api/v1/tests/test003")
+    resp = await client.get("/api/v1/tests/47b848d4-723a-4d0c-86b2-2beef940aff3")
     assert resp.status_code == 200
     body = resp.json()
-    assert body["test"]["id"] == "test003"
+    assert body["test"]["id"] == "47b848d4-723a-4d0c-86b2-2beef940aff3"
 
 
 @pytest.mark.asyncio
@@ -43,7 +43,7 @@ async def test_tests_by_category(client):
 
 @pytest.mark.asyncio
 async def test_test_preparation(client):
-    resp = await client.get("/api/v1/tests/test008/preparation")
+    resp = await client.get("/api/v1/tests/f4bedbe1-b5a9-4726-bfd2-2fff09f060f1/preparation")
     assert resp.status_code == 200
     body = resp.json()
     assert body["fasting_required"] is True

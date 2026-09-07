@@ -4,7 +4,7 @@ Seed the MongoDB database with demo tests, packages, and categories.
 Usage (Windows PowerShell, from project root, venv activated):
     python scripts/seed_database.py
 
-Safe to run multiple times — existing records (matched by id/package_id/name)
+Safe to run multiple times - existing records (matched by id/package_id/name)
 are not duplicated.
 """
 import asyncio
@@ -36,7 +36,11 @@ async def seed_tests(db) -> None:
         else:
             await db.tests.insert_one(test)
             inserted += 1
-    print(f"Tests: {len(tests)} processed, {inserted} newly inserted.")
+
+    current_ids = [t["id"] for t in tests]
+    delete_result = await db.tests.delete_many({"id": {"$nin": current_ids}})
+    print(f"Tests: {len(tests)} processed, {inserted} newly inserted, "
+          f"{delete_result.deleted_count} stale tests removed.")
 
 
 async def seed_packages(db) -> None:

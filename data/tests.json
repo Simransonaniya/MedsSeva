@@ -1,37 +1,865 @@
 [
-  {"id": "test001", "name": "Max Fever Panel", "category": "Fever Test", "description": "A broad panel to evaluate common causes of fever. DEMO DATA - not real pricing.", "price": 1950, "original_price": 1950, "discount_percentage": 0, "number_of_tests": 9, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["fever", "bukhar", "infection panel"], "related_tests": ["test002", "test003"], "active": true},
-  {"id": "test002", "name": "Monsoon Fever Panel", "category": "Fever Test", "description": "Covers common monsoon-season fever causes. DEMO DATA.", "price": 2250, "original_price": 2500, "discount_percentage": 10, "number_of_tests": 11, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["fever", "monsoon", "dengue", "malaria", "typhoid"], "related_tests": ["test001", "test003"], "active": true},
-  {"id": "test003", "name": "Dengue NS1 Antigen Test", "category": "Dengue Test", "description": "Detects dengue NS1 antigen, typically useful in the early days of fever. DEMO DATA.", "price": 600, "original_price": 600, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["dengue", "fever", "ns1", "mosquito"], "related_tests": ["test004"], "active": true},
-  {"id": "test004", "name": "Dengue IgG/IgM Antibody Test", "category": "Dengue Test", "description": "Detects dengue antibodies, useful later in the illness. DEMO DATA.", "price": 750, "original_price": 750, "discount_percentage": 0, "number_of_tests": 2, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["dengue", "igg", "igm", "antibody"], "related_tests": ["test003"], "active": true},
-  {"id": "test005", "name": "Malaria Antigen Test", "category": "Infectious Disease", "description": "Rapid test for malaria parasite antigens. DEMO DATA.", "price": 500, "original_price": 500, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["malaria", "fever", "mosquito"], "related_tests": ["test001"], "active": true},
-  {"id": "test006", "name": "Typhoid (Widal) Test", "category": "Infectious Disease", "description": "Checks for antibodies related to typhoid fever. DEMO DATA.", "price": 350, "original_price": 350, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["typhoid", "widal", "fever"], "related_tests": ["test001"], "active": true},
-  {"id": "test007", "name": "HbA1c (Glycated Hemoglobin)", "category": "Diabetes Test", "description": "Reflects average blood sugar over the past 2-3 months. DEMO DATA.", "price": 500, "original_price": 550, "discount_percentage": 9, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No fasting required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["diabetes", "sugar", "hba1c", "blood sugar"], "related_tests": ["test008", "test009"], "active": true},
-  {"id": "test008", "name": "Fasting Blood Sugar (FBS)", "category": "Diabetes Test", "description": "Measures blood glucose after an overnight fast. DEMO DATA.", "price": 100, "original_price": 100, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": true, "preparation": "8-12 hours fasting required, water is allowed.", "report_time": "Same day", "suitable_for": ["adults"], "keywords": ["diabetes", "sugar", "fasting", "glucose"], "related_tests": ["test007", "test009"], "active": true},
-  {"id": "test009", "name": "Postprandial Blood Sugar (PPBS)", "category": "Diabetes Test", "description": "Measures blood glucose 2 hours after a meal. DEMO DATA.", "price": 100, "original_price": 100, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "Test done 2 hours after eating.", "report_time": "Same day", "suitable_for": ["adults"], "keywords": ["diabetes", "sugar", "postprandial", "ppbs"], "related_tests": ["test007", "test008"], "active": true},
-  {"id": "test010", "name": "Thyroid Profile (T3, T4, TSH)", "category": "Thyroid Test", "description": "Evaluates thyroid gland function. DEMO DATA.", "price": 400, "original_price": 450, "discount_percentage": 11, "number_of_tests": 3, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["thyroid", "tsh", "t3", "t4"], "related_tests": [], "active": true},
-  {"id": "test011", "name": "Vitamin D (25-OH) Test", "category": "Vitamin Test", "description": "Measures vitamin D levels in blood. DEMO DATA.", "price": 1200, "original_price": 1400, "discount_percentage": 14, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24-48 hours", "suitable_for": ["adults", "children"], "keywords": ["vitamin d", "bone", "sun", "fatigue"], "related_tests": ["test012"], "active": true},
-  {"id": "test012", "name": "Vitamin B12 Test", "category": "Vitamin Test", "description": "Measures vitamin B12 levels, relevant for nerve and blood health. DEMO DATA.", "price": 800, "original_price": 900, "discount_percentage": 11, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults", "children"], "keywords": ["vitamin b12", "fatigue", "tiredness", "anemia"], "related_tests": ["test011", "test013"], "active": true},
-  {"id": "test013", "name": "Complete Blood Count (CBC)", "category": "Anemia Test", "description": "Evaluates red cells, white cells and platelets. DEMO DATA.", "price": 350, "original_price": 350, "discount_percentage": 0, "number_of_tests": 24, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["cbc", "anemia", "blood count", "hemoglobin"], "related_tests": ["test012"], "active": true},
-  {"id": "test014", "name": "Lipid Profile", "category": "Heart Test", "description": "Measures cholesterol and triglyceride levels. DEMO DATA.", "price": 600, "original_price": 700, "discount_percentage": 14, "number_of_tests": 8, "sample_type": "Blood", "fasting_required": true, "preparation": "9-12 hours fasting recommended.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["cholesterol", "heart", "lipid", "triglyceride"], "related_tests": ["test015"], "active": true},
-  {"id": "test015", "name": "ECG (Electrocardiogram)", "category": "Cardiology Test", "description": "Records the electrical activity of the heart. DEMO DATA.", "price": 300, "original_price": 300, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "N/A (procedure)", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults"], "keywords": ["ecg", "heart", "chest", "cardiac"], "related_tests": ["test014"], "active": true},
-  {"id": "test016", "name": "Kidney Function Test (KFT)", "category": "Kidney Test", "description": "Evaluates kidney health via creatinine, urea and related markers. DEMO DATA.", "price": 500, "original_price": 550, "discount_percentage": 9, "number_of_tests": 10, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["kidney", "creatinine", "urea", "kft"], "related_tests": [], "active": true},
-  {"id": "test017", "name": "Liver Function Test (LFT)", "category": "Liver Test", "description": "Evaluates liver health via enzymes and bilirubin. DEMO DATA.", "price": 500, "original_price": 550, "discount_percentage": 9, "number_of_tests": 11, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["liver", "lft", "bilirubin", "sgpt"], "related_tests": [], "active": true},
-  {"id": "test018", "name": "Beta hCG (Pregnancy Test)", "category": "Pregnancy Test", "description": "Blood test to confirm pregnancy. DEMO DATA.", "price": 400, "original_price": 400, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["women"], "keywords": ["pregnancy", "hcg", "beta hcg"], "related_tests": [], "active": true},
-  {"id": "test019", "name": "HIV I & II Antibody Test", "category": "HIV Test", "description": "Screens for HIV antibodies. DEMO DATA.", "price": 450, "original_price": 450, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["hiv", "std", "sexual health"], "related_tests": ["test020"], "active": true},
-  {"id": "test020", "name": "VDRL Test (Syphilis Screening)", "category": "STD Test", "description": "Screens for syphilis infection. DEMO DATA.", "price": 300, "original_price": 300, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["vdrl", "syphilis", "std"], "related_tests": ["test019"], "active": true},
-  {"id": "test021", "name": "Allergy Profile (Basic Panel)", "category": "Allergy Test", "description": "Screens for common food and environmental allergens. DEMO DATA.", "price": 2500, "original_price": 3000, "discount_percentage": 17, "number_of_tests": 20, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "3-5 days", "suitable_for": ["adults", "children"], "keywords": ["allergy", "rash", "sneezing", "food allergy"], "related_tests": [], "active": true},
-  {"id": "test022", "name": "TB Gold QuantiFERON Test", "category": "Tuberculosis Test", "description": "Screens for tuberculosis infection. DEMO DATA.", "price": 3200, "original_price": 3500, "discount_percentage": 9, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "48 hours", "suitable_for": ["adults"], "keywords": ["tb", "tuberculosis", "cough"], "related_tests": [], "active": true},
-  {"id": "test023", "name": "Calcium & Vitamin D Bone Panel", "category": "Bone Health Test", "description": "Evaluates calcium and vitamin D for bone health. DEMO DATA.", "price": 1500, "original_price": 1700, "discount_percentage": 12, "number_of_tests": 3, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24-48 hours", "suitable_for": ["adults", "senior citizens"], "keywords": ["bone", "calcium", "vitamin d", "joint pain"], "related_tests": ["test011"], "active": true},
-  {"id": "test024", "name": "PSA (Prostate Specific Antigen)", "category": "Prostate Test", "description": "Screens for prostate-related concerns. DEMO DATA.", "price": 700, "original_price": 700, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["men"], "keywords": ["prostate", "psa", "men health"], "related_tests": [], "active": true},
-  {"id": "test025", "name": "CA-125 (Ovarian Cancer Marker)", "category": "Female Cancer", "description": "A tumor marker sometimes used in evaluating ovarian conditions. DEMO DATA.", "price": 1500, "original_price": 1500, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "48 hours", "suitable_for": ["women"], "keywords": ["ca-125", "ovarian", "cancer marker", "women health"], "related_tests": [], "active": true},
-  {"id": "test026", "name": "AMH (Anti-Mullerian Hormone)", "category": "Infertility Test", "description": "Assesses ovarian reserve, relevant for fertility evaluation. DEMO DATA.", "price": 1800, "original_price": 2000, "discount_percentage": 10, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "48-72 hours", "suitable_for": ["women"], "keywords": ["amh", "fertility", "infertility", "ovarian reserve"], "related_tests": [], "active": true},
-  {"id": "test027", "name": "Testosterone Total Test", "category": "Hormone Test", "description": "Measures testosterone hormone levels. DEMO DATA.", "price": 900, "original_price": 900, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24-48 hours", "suitable_for": ["adults"], "keywords": ["testosterone", "hormone", "fatigue"], "related_tests": [], "active": true},
-  {"id": "test028", "name": "Iron Studies Panel", "category": "Iron Test", "description": "Evaluates iron levels and related markers. DEMO DATA.", "price": 900, "original_price": 1000, "discount_percentage": 10, "number_of_tests": 5, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults", "children"], "keywords": ["iron", "anemia", "tiredness", "weakness"], "related_tests": ["test013"], "active": true},
-  {"id": "test029", "name": "Chest X-Ray", "category": "Lung Test", "description": "Basic imaging to evaluate the lungs and chest. DEMO DATA.", "price": 400, "original_price": 400, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "N/A (imaging)", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults", "children"], "keywords": ["chest", "lung", "xray", "cough", "breathing"], "related_tests": [], "active": true},
-  {"id": "test030", "name": "Pulmonary Function Test (PFT)", "category": "Lung Test", "description": "Assesses lung capacity and airflow. DEMO DATA.", "price": 1200, "original_price": 1200, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "N/A (procedure)", "fasting_required": false, "preparation": "Avoid heavy meals before the test.", "report_time": "Same day", "suitable_for": ["adults"], "keywords": ["lung", "pft", "breathing", "asthma"], "related_tests": ["test029"], "active": true},
-  {"id": "test031", "name": "ANA (Antinuclear Antibody) Test", "category": "Auto Immune", "description": "Screens for autoimmune activity. DEMO DATA.", "price": 1100, "original_price": 1200, "discount_percentage": 8, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "48-72 hours", "suitable_for": ["adults"], "keywords": ["ana", "autoimmune", "joint pain"], "related_tests": [], "active": true},
-  {"id": "test032", "name": "hs-CRP (High Sensitivity CRP)", "category": "Immunity Test", "description": "Measures inflammation levels in the body. DEMO DATA.", "price": 600, "original_price": 650, "discount_percentage": 8, "number_of_tests": 1, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["crp", "inflammation", "immunity"], "related_tests": [], "active": true},
-  {"id": "test033", "name": "COVID-19 RT-PCR Test", "category": "COVID-19 IL-6", "description": "Detects active COVID-19 infection. DEMO DATA.", "price": 700, "original_price": 700, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "Nasal/Throat Swab", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults", "children"], "keywords": ["covid", "coronavirus", "cough", "fever"], "related_tests": ["test001"], "active": true},
-  {"id": "test034", "name": "BMI & Body Composition Analysis", "category": "Obesity", "description": "Evaluates body mass index and composition. DEMO DATA.", "price": 500, "original_price": 500, "discount_percentage": 0, "number_of_tests": 1, "sample_type": "N/A (procedure)", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "Same day", "suitable_for": ["adults"], "keywords": ["obesity", "bmi", "weight"], "related_tests": [], "active": true},
-  {"id": "test035", "name": "Blood Pressure & Hypertension Panel", "category": "Hypertension", "description": "Evaluates blood pressure and related cardiac risk markers. DEMO DATA.", "price": 800, "original_price": 900, "discount_percentage": 11, "number_of_tests": 4, "sample_type": "Blood", "fasting_required": false, "preparation": "No special preparation required.", "report_time": "24 hours", "suitable_for": ["adults"], "keywords": ["blood pressure", "hypertension", "bp"], "related_tests": ["test014"], "active": true}
+  {
+    "id": "0102e0da-86de-4bd2-8ce0-b5e26d73d626",
+    "name": "SGPT (ALT)",
+    "category": "Liver Test",
+    "description": "Measures ALT enzyme levels, an indicator of liver cell health.",
+    "price": 149,
+    "original_price": 299,
+    "discount_percentage": 50,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "sgpt",
+      "alt",
+      "liver",
+      "liver enzyme"
+    ],
+    "related_tests": [
+      "9356cced-b83a-4b41-8000-2d1a3b85a1ed"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "086e5a42-4e81-42cf-9cb2-dee96700f1a8",
+    "name": "Hepatitis B Surface Antigen",
+    "category": "Liver Test",
+    "description": "Screens for active Hepatitis B infection.",
+    "price": 499,
+    "original_price": 899,
+    "discount_percentage": 44,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "hepatitis b",
+      "hbsag",
+      "liver",
+      "infection"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "9356cced-b83a-4b41-8000-2d1a3b85a1ed",
+    "name": "Liver Function Test (LFT)",
+    "category": "Liver Test",
+    "description": "A panel evaluating liver enzymes, proteins, and bilirubin.",
+    "price": 399,
+    "original_price": 699,
+    "discount_percentage": 43,
+    "number_of_tests": 11,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "lft",
+      "liver",
+      "liver function",
+      "sgpt",
+      "sgot",
+      "bilirubin"
+    ],
+    "related_tests": [
+      "0102e0da-86de-4bd2-8ce0-b5e26d73d626",
+      "cec1fe20-d686-46d8-a796-9d7a06fc926b"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "cec1fe20-d686-46d8-a796-9d7a06fc926b",
+    "name": "Bilirubin Total/Direct",
+    "category": "Liver Test",
+    "description": "Measures bilirubin levels, relevant for jaundice and liver evaluation.",
+    "price": 149,
+    "original_price": 299,
+    "discount_percentage": 50,
+    "number_of_tests": 3,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "bilirubin",
+      "jaundice",
+      "liver"
+    ],
+    "related_tests": [
+      "9356cced-b83a-4b41-8000-2d1a3b85a1ed"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "7e94a3c4-ea17-4a09-80f8-cc7acc654113",
+    "name": "ESR (Westergren Method)",
+    "category": "Immunity Test",
+    "description": "Measures inflammation levels in the body using erythrocyte sedimentation rate.",
+    "price": 599,
+    "original_price": 999,
+    "discount_percentage": 40,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "esr",
+      "inflammation",
+      "infection",
+      "fever"
+    ],
+    "related_tests": [
+      "8267b09a-65c7-4541-a6fc-11fd59738e19"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "924ea666-ca78-4b8e-9ff8-38bf6b49daf5",
+    "name": "Vitamin D Total (25-OH)",
+    "category": "Vitamin Test",
+    "description": "Measures vitamin D levels in blood.",
+    "price": 799,
+    "original_price": 1299,
+    "discount_percentage": 38,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "vitamin d",
+      "bone",
+      "sun",
+      "fatigue"
+    ],
+    "related_tests": [
+      "3eb57315-b96f-46dd-8284-5be30ec9a31b",
+      "bd17f8c2-485f-419d-b2bc-10a5d2f1e3b8"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "3eb57315-b96f-46dd-8284-5be30ec9a31b",
+    "name": "Vitamin B12 (Cobalamin)",
+    "category": "Vitamin Test",
+    "description": "Measures vitamin B12 levels, relevant for nerve and blood health.",
+    "price": 499,
+    "original_price": 849,
+    "discount_percentage": 41,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": true,
+    "preparation": "8-10 hours fasting required, water is allowed.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "vitamin b12",
+      "fatigue",
+      "tiredness",
+      "anemia"
+    ],
+    "related_tests": [
+      "924ea666-ca78-4b8e-9ff8-38bf6b49daf5"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "edf2beb6-a566-488a-be95-e05f09dae430",
+    "name": "Iron Profile",
+    "category": "Iron Test",
+    "description": "Evaluates iron levels and related markers.",
+    "price": 699,
+    "original_price": 1199,
+    "discount_percentage": 42,
+    "number_of_tests": 4,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "iron",
+      "anemia",
+      "tiredness",
+      "weakness"
+    ],
+    "related_tests": [
+      "55634161-30c5-40c6-be7d-0a7d4430f6f9"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "b6e540d4-09a2-4d3c-9d37-01e655bea6b8",
+    "name": "Calcium Test",
+    "category": "Bone Health Test",
+    "description": "Measures calcium levels, relevant for bone health.",
+    "price": 199,
+    "original_price": 349,
+    "discount_percentage": 43,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults",
+      "senior citizens"
+    ],
+    "keywords": [
+      "calcium",
+      "bone",
+      "joint pain"
+    ],
+    "related_tests": [
+      "924ea666-ca78-4b8e-9ff8-38bf6b49daf5"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "bd17f8c2-485f-419d-b2bc-10a5d2f1e3b8",
+    "name": "Vitamin D & B12 Deficiency Panel",
+    "category": "Vitamin Test",
+    "description": "Combined panel evaluating both Vitamin D and Vitamin B12 levels.",
+    "price": 799,
+    "original_price": 1299,
+    "discount_percentage": 38,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "vitamin d",
+      "vitamin b12",
+      "fatigue",
+      "deficiency panel"
+    ],
+    "related_tests": [
+      "924ea666-ca78-4b8e-9ff8-38bf6b49daf5",
+      "3eb57315-b96f-46dd-8284-5be30ec9a31b"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "47b848d4-723a-4d0c-86b2-2beef940aff3",
+    "name": "Dengue Duo NS1+IgG+IgM",
+    "category": "Dengue Test",
+    "description": "Combined test detecting dengue NS1 antigen and IgG/IgM antibodies.",
+    "price": 699,
+    "original_price": 1099,
+    "discount_percentage": 36,
+    "number_of_tests": 3,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "dengue",
+      "fever",
+      "ns1",
+      "igg",
+      "igm",
+      "mosquito"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "c9acf998-6795-459d-b717-908e01659f96",
+    "name": "Typhoid Rapid Test",
+    "category": "Infectious Disease",
+    "description": "Rapid screening test for typhoid fever.",
+    "price": 199,
+    "original_price": 349,
+    "discount_percentage": 43,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "1 hour",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "typhoid",
+      "fever",
+      "widal"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "a1951f11-4812-4a9f-98ba-38ded29081f6",
+    "name": "Malaria PF/PV Rapid",
+    "category": "Infectious Disease",
+    "description": "Rapid test for malaria parasite antigens (PF and PV strains).",
+    "price": 249,
+    "original_price": 449,
+    "discount_percentage": 45,
+    "number_of_tests": 2,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "1 hour",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "malaria",
+      "fever",
+      "mosquito"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "8267b09a-65c7-4541-a6fc-11fd59738e19",
+    "name": "CRP Quantitative",
+    "category": "Immunity Test",
+    "description": "Measures C-reactive protein, a marker of inflammation or infection.",
+    "price": 349,
+    "original_price": 569,
+    "discount_percentage": 39,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "crp",
+      "inflammation",
+      "infection",
+      "fever"
+    ],
+    "related_tests": [
+      "7e94a3c4-ea17-4a09-80f8-cc7acc654113"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "b2fe5760-89a5-4fdc-a89c-8b591386d44e",
+    "name": "COVID-19 RT PCR",
+    "category": "COVID-19 IL-6",
+    "description": "Detects active COVID-19 infection.",
+    "price": 799,
+    "original_price": 1499,
+    "discount_percentage": 47,
+    "number_of_tests": 1,
+    "sample_type": "Nasal/Throat Swab",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "covid",
+      "coronavirus",
+      "cough",
+      "fever"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "31a4288b-e0e5-4f0a-a306-c5040a65c231",
+    "name": "Thyroid Profile T3/T4/TSH",
+    "category": "Thyroid Test",
+    "description": "Evaluates thyroid gland function.",
+    "price": 349,
+    "original_price": 649,
+    "discount_percentage": 46,
+    "number_of_tests": 3,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "thyroid",
+      "tsh",
+      "t3",
+      "t4"
+    ],
+    "related_tests": [
+      "913821e5-c734-4ebd-ac82-0d8223e1a106"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "913821e5-c734-4ebd-ac82-0d8223e1a106",
+    "name": "Thyroid Free FT3/FT4/TSH",
+    "category": "Thyroid Test",
+    "description": "Evaluates free (unbound) thyroid hormone levels.",
+    "price": 449,
+    "original_price": 799,
+    "discount_percentage": 44,
+    "number_of_tests": 3,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "thyroid",
+      "free t3",
+      "free t4",
+      "tsh"
+    ],
+    "related_tests": [
+      "31a4288b-e0e5-4fea-a3e6-c5040a05c231"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "9888fb1b-9072-4e36-9d01-33acfe376386",
+    "name": "TSH Ultra Sensitive",
+    "category": "Thyroid Test",
+    "description": "A highly sensitive test measuring thyroid-stimulating hormone.",
+    "price": 249,
+    "original_price": 449,
+    "discount_percentage": 45,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "tsh",
+      "thyroid"
+    ],
+    "related_tests": [
+      "31a4288b-e0e5-4fea-a3e6-c5040a05c231"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "8000f3f0-4502-46b5-83b4-66f87fcf36a3",
+    "name": "Anti TPO Antibody",
+    "category": "Thyroid Test",
+    "description": "Detects thyroid autoantibodies, relevant for autoimmune thyroid conditions.",
+    "price": 799,
+    "original_price": 1399,
+    "discount_percentage": 43,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "thyroid",
+      "anti tpo",
+      "autoimmune"
+    ],
+    "related_tests": [
+      "31a4288b-e0e5-4fea-a3e6-c5040a05c231"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "06d6d4b5-b1d8-40cc-ac17-a48cb6e3f227",
+    "name": "Lipid Profile (7 param)",
+    "category": "Heart Test",
+    "description": "Measures cholesterol and triglyceride levels.",
+    "price": 349,
+    "original_price": 599,
+    "discount_percentage": 42,
+    "number_of_tests": 7,
+    "sample_type": "Blood",
+    "fasting_required": true,
+    "preparation": "9-12 hours fasting recommended.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "cholesterol",
+      "heart",
+      "lipid",
+      "triglyceride"
+    ],
+    "related_tests": [
+      "ea5b31c7-dd62-4f1b-be7c-a94ec0c1ac0b"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "ea5b31c7-dd62-4f1b-be7c-a94ec0c1ac0b",
+    "name": "Troponin I",
+    "category": "Cardiology Test",
+    "description": "A cardiac marker used to evaluate possible heart muscle injury.",
+    "price": 799,
+    "original_price": 1299,
+    "discount_percentage": 38,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "6 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "troponin",
+      "heart",
+      "chest pain",
+      "cardiac"
+    ],
+    "related_tests": [
+      "06d6d4b5-b1d8-40cc-ac17-a48cb6e3f227"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "cd508e55-0beb-4eed-8cce-2064389c6fd2",
+    "name": "CRP (Cardiac Risk)",
+    "category": "Cardiology Test",
+    "description": "A cardiac-focused CRP test used to assess cardiovascular inflammation risk.",
+    "price": 499,
+    "original_price": 699,
+    "discount_percentage": 29,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "crp",
+      "heart",
+      "cardiac risk",
+      "inflammation"
+    ],
+    "related_tests": [
+      "8267b09a-65c7-4541-a6fc-11fd59738e19"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "7df57d9f-50cd-480c-9e5b-93b84bfa49fd",
+    "name": "ECG",
+    "category": "Cardiology Test",
+    "description": "Records the electrical activity of the heart.",
+    "price": 999,
+    "original_price": 1999,
+    "discount_percentage": 50,
+    "number_of_tests": 1,
+    "sample_type": "N/A (procedure)",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "10 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "ecg",
+      "heart",
+      "chest",
+      "cardiac"
+    ],
+    "related_tests": [
+      "06d6d4b5-b1d8-40cc-ac17-a48cb6e3f227"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "f4bedbe1-b5a9-4726-bfd2-2fff09f060f1",
+    "name": "Blood Sugar Fasting",
+    "category": "Diabetes Test",
+    "description": "Measures blood glucose after an overnight fast.",
+    "price": 79,
+    "original_price": 149,
+    "discount_percentage": 47,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": true,
+    "preparation": "8-12 hours fasting required, water is allowed.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "diabetes",
+      "sugar",
+      "fasting",
+      "glucose"
+    ],
+    "related_tests": [
+      "2560d944-53cc-46ee-aaa8-4c25c239b3af",
+      "afa3701a-f1e1-4c0f-8587-8a9d8c3a5995"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "2560d944-53cc-46ee-aaa8-4c25c239b3af",
+    "name": "HbA1c - 3-Month Average",
+    "category": "Diabetes Test",
+    "description": "Reflects average blood sugar over the past 2-3 months.",
+    "price": 299,
+    "original_price": 549,
+    "discount_percentage": 46,
+    "number_of_tests": 2,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No fasting required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "diabetes",
+      "sugar",
+      "hba1c",
+      "blood sugar"
+    ],
+    "related_tests": [
+      "f4bedbe1-b5a9-4726-bfd2-2fff09f060f1"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "afa3701a-f1e1-4c0f-8587-8a9d8c3a5995",
+    "name": "Blood Sugar PP",
+    "category": "Diabetes Test",
+    "description": "Measures blood glucose 2 hours after a meal.",
+    "price": 89,
+    "original_price": 169,
+    "discount_percentage": 47,
+    "number_of_tests": 1,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "Test done 2 hours after eating.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "diabetes",
+      "sugar",
+      "postprandial",
+      "ppbs"
+    ],
+    "related_tests": [
+      "f4bedbe1-b5a9-4726-bfd2-2fff09f060f1"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "8073a909-fee2-43a2-9640-5e1d41a3a62e",
+    "name": "Insulin Fasting",
+    "category": "Diabetes Test",
+    "description": "Measures fasting insulin levels, relevant for insulin resistance evaluation.",
+    "price": 699,
+    "original_price": 1099,
+    "discount_percentage": 36,
+    "number_of_tests": 2,
+    "sample_type": "Blood",
+    "fasting_required": true,
+    "preparation": "8-12 hours fasting required, water is allowed.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults"
+    ],
+    "keywords": [
+      "insulin",
+      "diabetes",
+      "sugar"
+    ],
+    "related_tests": [
+      "f4bedbe1-b5a9-4726-bfd2-2fff09f060f1"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "55634161-30c5-40c6-be7d-0a7d4430f6f9",
+    "name": "Complete Blood Count (CBC)",
+    "category": "Anemia Test",
+    "description": "Evaluates red cells, white cells and platelets.",
+    "price": 299,
+    "original_price": 499,
+    "discount_percentage": 40,
+    "number_of_tests": 14,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "cbc",
+      "anemia",
+      "blood count",
+      "hemoglobin"
+    ],
+    "related_tests": [
+      "edef1744-5c32-431a-a0b3-ec78eeb99199"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "6f6f6ea2-8cd7-4672-a1f4-8b25ee1ad2fc",
+    "name": "Urine Routine & Microscopy",
+    "category": "Kidney Test",
+    "description": "A general urine test evaluating kidney and urinary tract health.",
+    "price": 99,
+    "original_price": 199,
+    "discount_percentage": 50,
+    "number_of_tests": 18,
+    "sample_type": "Urine",
+    "fasting_required": false,
+    "preparation": "Provide a clean-catch midstream urine sample.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "urine",
+      "kidney",
+      "urinary tract"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "edef1744-5c32-431a-a0b3-ec78eeb99199",
+    "name": "Peripheral Smear Examination",
+    "category": "Anemia Test",
+    "description": "Microscopic examination of blood cells, relevant for anemia and blood disorder evaluation.",
+    "price": 199,
+    "original_price": 349,
+    "discount_percentage": 43,
+    "number_of_tests": 4,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "24 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "peripheral smear",
+      "anemia",
+      "blood disorder"
+    ],
+    "related_tests": [
+      "55634161-30c5-40c6-be7d-0a7d4430f6f9"
+    ],
+    "active": true,
+    "is_demo_data": true
+  },
+  {
+    "id": "069e0bb8-fbf3-4ee8-a067-b07adbda4bdb",
+    "name": "Blood Group & Rh Typing",
+    "category": "Blood Disorder",
+    "description": "Determines ABO blood group and Rh factor.",
+    "price": 149,
+    "original_price": 299,
+    "discount_percentage": 50,
+    "number_of_tests": 2,
+    "sample_type": "Blood",
+    "fasting_required": false,
+    "preparation": "No special preparation required.",
+    "report_time": "12 hours",
+    "suitable_for": [
+      "adults",
+      "children"
+    ],
+    "keywords": [
+      "blood group",
+      "rh typing",
+      "blood type"
+    ],
+    "related_tests": [],
+    "active": true,
+    "is_demo_data": true
+  }
 ]

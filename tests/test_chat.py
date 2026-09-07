@@ -26,7 +26,7 @@ async def test_dengue_price_english(client):
     assert resp.status_code == 200
     body = resp.json()
     assert body["success"] is True
-    assert "600" in body["message"] or any("Dengue" in r["name"] for r in body["recommendations"])
+    assert "699" in body["message"] or any("Dengue" in r["name"] for r in body["recommendations"])
 
 
 @pytest.mark.asyncio

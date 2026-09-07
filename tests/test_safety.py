@@ -49,7 +49,7 @@ async def test_dengue_test_returns_correct_catalog_price(client):
     body = resp.json()
     assert "1,200" not in body["message"] and "1200" not in body["message"]
     if body["recommendations"]:
-        assert any(r["price"] == 600 for r in body["recommendations"] if "Dengue" in r["name"])
+        assert any(r["price"] == 699 for r in body["recommendations"] if "Dengue" in r["name"])
 
 
 @pytest.mark.asyncio

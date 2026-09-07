@@ -87,6 +87,8 @@ CATEGORY_CONDITION_MAP: Dict[str, List[str]] = {
     "HIV Test": ["HIV infection"],
     "Tuberculosis Test": ["tuberculosis"],
     "Gastro Test": ["gastroenteritis", "food-borne infection"],
+    "Immunity Test": ["inflammation", "infection"],
+    "Blood Disorder": ["anemia", "blood clotting disorder"],
 }
 
 
